@@ -87,7 +87,6 @@ export default function ReflectionInsights({ chats = [] }) {
 
       setPieData(chartData);
 
-      // Set current emoji based on most common mood
       if (total > 0) {
         const mostCommonMood = Object.entries(moodCounts).reduce((a, b) =>
           moodCounts[a[0]] > moodCounts[b[0]] ? a : b
@@ -98,7 +97,6 @@ export default function ReflectionInsights({ chats = [] }) {
         else setCurrentEmoji("😐");
       }
     } else {
-      // Use mock data if no chats available
       const mockData = [
         { name: "Positive", value: 2, percentage: 40 },
         { name: "Negative", value: 1, percentage: 20 },
